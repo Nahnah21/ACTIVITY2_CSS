@@ -1,0 +1,802 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+	background-color:#FDF0D6;
+	font-family: Emilys Candy;
+}
+
+/* HEADER */
+header {
+    background: #FDF0D6;
+    color: #444547;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    position: fixed;    
+    top: 0;             
+    width: 100%;
+}
+
+.logo {
+    font-size: 50px;
+    font-family: "Lavishly Yours", "Molle";
+    font-weight:bold;
+}
+
+nav {
+    background-color:#FFFCF9;
+    padding: 15px 20px;
+    border-radius:15px;
+
+}
+
+.nav-links {
+    margin: 0 60px;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links a {
+    color: #444547;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: gold;
+}
+/* HEADER END*/
+
+
+
+/* HOME */
+.hero-split {
+    padding-top:70px; 
+    display: flex;
+    margin: 30px 0px;
+    min-height: 83vh;
+    align-items: center;
+    background: #FFFCF9;
+    border-bottom:2px solid gold;
+}
+.hero-text { 
+    flex: 1; 
+    padding: 10%; 
+}
+
+.hero-text .subtitle {
+    color: #DCBB5E; 
+    text-transform: uppercase;
+    letter-spacing: 3px; 
+    font-size: 1.3rem; 
+}
+
+.hero-text h2 {
+    font-size:4.0rem;
+    margin: 20px 0;
+    font-weight: 400;
+    color:#42364D;
+} 
+
+.hero-text p {
+    color: #42364D;
+    max-width: 400px; 
+    margin-bottom: 30px;
+    font-family:Sour Gummy;
+}
+
+.cta-line { 
+    color: #42364D;
+    text-decoration: none; 
+    font-weight: 600;
+    border-bottom: 2pxa; 
+    padding-bottom: 5px; 
+    background-color: #daebf2;
+    padding: 10px 10px;
+    border-radius:10px;
+}
+
+.cta-line:hover { 
+    background-color:gold;
+}
+
+.hero-image { 
+    flex: 1; height: 83vh; 
+    overflow: hidden; 
+}
+
+.hero-image img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+.collection {
+    padding: 100px 40px; 
+}
+
+.section-title {
+    text-align: center; 
+    margin-bottom: 70px; 
+}
+
+.section-title h3 { 
+    color: #42364D;
+    font-size: 2.7rem; 
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.img-wrapper { 
+    overflow: hidden;
+    margin-bottom: 15px;
+    background: #f0f0f0; 
+}
+
+.img-wrapper img {
+    width: 100%; 
+    transition: transform 0.8s ease; 
+}
+
+.product:hover img { 
+    transform: scale(1.05); 
+}
+
+.product h4 {
+    color: #DCBB5E;
+    font-size: 1.5rem; 
+    font-weight: 400; 
+    text-align: center; 
+}
+
+.description {
+    color: #42364D;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    text-align: center;  
+    font-family:Sour Gummy;
+}
+
+@media (max-width: 992px) {
+    .hero-split { flex-direction: column-reverse; }
+    .hero-text { text-align: center; padding: 60px 20px; }
+    .hero-text p { margin: 0 auto 30px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+}
+/* HOME END */
+
+
+
+
+
+
+/* ABOUT */
+.about-page {
+    padding-top:90px; 
+}
+
+.about-hero {
+    height: 65vh;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('flower6.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #DCBB5E;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero-content h2 {
+    font-size: 3.0rem;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    margin:0;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    font-family: Sour Gummy;
+}
+
+.founder-section {
+    padding: 130px 20px;
+    background-color: #FFFCF9;
+}
+
+.founder-box {
+    display: flex;
+    align-items: center;
+    gap: 60px; 
+    background-color: #FDF0D6; 
+    padding: 40px;
+    border-radius: 30px; 
+    border:solid gold;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.founder-image {
+    flex: 1;
+}
+
+.responsive-img {
+    width: 100%;
+    height: 600px;
+    border-radius: 20px;
+    display: block;
+}
+
+.founder-text {
+    flex: 1.2;
+}
+
+.founder-text h3 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #444547;
+    margin-bottom: 5px;
+    font-family: Sour Gummy;
+}
+
+.owner-name {
+    font-size: 3rem;
+    font-style:italic;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    color: gold;
+}
+
+.founder-text p {
+    line-height: 1.8; 
+    font-size: 1.0rem;
+    margin-bottom: 15px;
+    color: #444547;
+    font-family: Sour Gummy;
+}
+
+
+.mission-image-style {
+    background-color: #FDF0D6;
+    padding-bottom: 80px;
+}
+
+.mission-gallery {
+    background-color: #FDF0D6;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+.mission-gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px; 
+}
+
+.mission-text-container {
+    max-width: 1100px;
+    margin: 60px auto 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.mission-headline {
+    font-size: 3rem;
+    color: #42364D;
+    margin-bottom: 40px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.mission-columns p {
+    column-count: 2;
+    column-gap: 50px;
+    color: #42364D;
+    font-family: Sour Gummy;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.why-choose-us {
+    background-color: #FDF0D6; 
+    padding: 80px 20px;
+}
+
+.container-small {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.why-title {
+    font-size: 2.5rem;
+    color: #42364D;
+    margin-bottom: 50px;
+}
+
+.why-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.why-item {
+    flex: 1;
+    min-width: 280px;
+    background: #FDF0D6; 
+    padding: 40px 20px;
+    border-radius: 20px;
+    border: 1px solid gold;
+    transition: 0.3s ease; 
+}
+
+.why-item:hover {
+    transform: translateY(-10px);
+    background-color: #fff;
+}
+
+.why-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .why-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .why-item {
+        width: 100%;
+    }
+
+    .mission-headline {
+        font-size: 2rem;
+    }
+    .mission-columns p {
+        column-count: 1; /* Stacks back to one column on phones */
+    }
+
+    .founder-box {
+        flex-direction: column;
+        padding: 30px;
+        text-align: center;
+    }
+    
+    .owner-name {
+        font-size: 2rem;
+    }
+}
+/* ABOUT END */
+
+
+
+/* SERVICES */
+.swipe-intro {
+    background-color: #FFFCF9;
+    padding: 150px 0 40px 0; 
+    overflow: hidden;
+}
+
+.swipe-wrapper {
+    display: flex;
+    overflow-x: auto; 
+    gap: 15px;
+    padding: 0 20px 20px 20px;
+    
+   
+    scroll-snap-type: x mandatory; 
+    scrollbar-width: none; 
+}
+
+.swipe-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.swipe-item {
+    flex: 0 0 auto; 
+    width: 140px;
+    height: 200px;
+    border-radius: 70px; 
+    overflow: hidden;
+    border: 3px solid gold;
+    scroll-snap-align: center; 
+}
+
+.swipe-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.intro-text {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #FFFCF9; 
+}
+
+.intro-text h2 {
+    font-family: "Lavishly Yours", cursive;
+    font-size: 3rem;
+    color: #42364D;
+    margin-bottom: 10px;
+}
+
+.intro-text p {
+    font-family: 'Sour Gummy';
+    color: #444547;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .swipe-item {
+        width: 110px;
+        height: 160px;
+    }
+    
+    .intro-text h2 {
+        font-size: 2.2rem;
+    }
+}
+
+.products-main {
+    padding-top: 110px; 
+    background-color: #FDF0D6;
+}
+
+.category-name {
+    font-family: "Lavishly Yours", "Molle";
+    color: #42364D;
+    font-size: 3rem;
+    margin: 40px 5% 0px;
+    text-align: left;
+}
+
+.category-name::after {
+    content: "";
+    display: block;
+    width: 90%;
+    height: 1px;
+    background-color: #ddd;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 20px;
+    padding: 0 5% 50px;
+}
+
+.products-item {
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.products-item:hover {
+    transform: translateY(-5px);
+}
+
+.image-box {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.products-data {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.products-data h4 {
+    font-family: 'Sour Gummy';
+    font-size: 0.95rem;
+    color: #42364D;
+    margin-bottom: 5px;
+}
+
+.price-tag {
+    font-family: 'Sour Gummy';
+    color: #DCBB5E;
+    font-weight: bold;
+}
+
+@media (max-width: 1100px) {
+    .item-grid { 
+	grid-template-columns: repeat(3, 1fr); 
+    }
+}
+
+@media (max-width: 768px) {
+    .item-grid { 
+	grid-template-columns: repeat(2, 1fr); 
+    }
+    .category-name { 
+	font-size: 2.2rem; 
+    }
+}
+
+@media (max-width: 480px) {
+    .item-grid { 
+	grid-template-columns: 1fr; 
+    }
+}
+/* SERVICES END */
+
+
+
+
+/* CONTACT */
+.contact-main {
+    border-bottom: 2px solid gold; 
+    padding-top: 150px;
+    background-color: #FFFCF9 ;
+    min-height: 80vh;
+}
+
+.contact-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+    padding: 40px 20px;
+}
+
+.map-box {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-box {
+    flex: 1;
+}
+
+.form-box h2 {
+    color: #42364D;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-box input, 
+.form-box textarea {
+    width: 100%;
+    padding: 12px 0;
+    margin-bottom: 25px;
+    border: none;
+    border-bottom: 1px solid #42364D;     
+    font-family: Sour Gummy;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-box input:focus, 
+.form-box textarea:focus {
+    border-bottom: 2px solid #42364D;
+}
+
+.send-btn {
+    background-color: #daebf2;
+    color: 42364D;
+    padding: 15px 40px;
+    border: none;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.send-btn:hover {
+    background-color: gold;
+}
+
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column; 
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+.main-contact {
+    background-color:#FDF0D6;
+    padding: 60px 0;
+    color: #555;
+}
+
+contact{
+    border-top: 2px solid gold; 
+    padding-top: 60px;             
+    margin-top: 80px;              
+}
+
+.contact-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap; 
+    gap: 130px;
+}
+
+.contact-col h3 {
+    font-size: 1.2rem;
+    color: #42364D;
+    margin-bottom: 20px;
+}
+
+.contact-col p, .contact-list li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    font-family:'Sour Gummy';
+}
+
+.contact-list { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.hours-card {
+    flex: 0 1 350px;
+    background: url('flower5.jpg') center/cover; 
+    border-radius: 20px;
+    overflow: hidden;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hours-overlay {
+    background: rgba(0, 0, 0, 0.6); 
+    padding: 30px;
+    text-align: center;
+}
+
+.time-slot {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.time-slot strong {
+    color: #FFFCF9; 
+    font-size: 1rem; 
+}
+
+.time-slot span {
+    color: #FFFCF9; 
+    font-size: 0.9rem; 
+}
+
+.socials { 
+   text-align: left; 
+   font-size: 0.8rem; 
+}
+
+.social-icons { 
+   margin-bottom: 15px; 
+}
+
+.social-icons a {
+   margin-right: 10px; 
+   text-decoration: none;
+   color: #1a1a1a; 
+   font-weight: bold; 
+}
+
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hours-card { 
+	width: 100%; 
+    }
+}
+/* CONTACT END */
+
+
+
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #FFFCF9; 
+    padding-top: 50px;
+    text-align: center;
+    border-top: 2px solid gold; 
+}
+
+.footer-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+.logo-text {
+    font-family: "Lavishly Yours", "Molle";
+    font-size: 2.9rem;
+    letter-spacing: 4px;
+    color: #42364D;
+    margin: 0;
+}
+
+.footer-tagline p {
+    font-size: 1rem;
+    color: #42364D;
+    font-style: italic;
+    margin-top: -10px; 
+}
+
+.footer-socials a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #42364D;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    opacity: 0.6;
+}
+
+.footer-bottom {
+    border-top: 2px dashed gold; 
+    padding: 25px 0;
+}
+
+.footer-bottom p {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #888;
+    text-transform: uppercase;
+}
+/* FOOTER END */
